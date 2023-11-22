@@ -2,3 +2,4 @@
 - [Jetbrains Multiplatform samples](https://www.jetbrains.com/help/kotlin-multiplatform-dev/multiplatform-samples.html)
 - [Current platform stability levels](https://www.jetbrains.com/help/kotlin-multiplatform-dev/supported-platforms.html#current-platform-stability-levels-for-the-core-kotlin-multiplatform-technology)
 - [Kotlin-to-Swift interoperability](https://github.com/kotlin-hands-on/kotlin-swift-interopedia)
+- [Kotlin Multiplatform Wizard](https://kmp.jetbrains.com/)
