@@ -1,0 +1,4 @@
+1. Add `shared` module to the Android project.
+2. Setup CI to build your app with included `shared` module
+3. Make sure that you app unit tests are executed with those placed in `shared`.
+4. Rename you `app` directory to `androidApp`
